@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TP FINAL BLOG VIDEOJUEGOS - Todos los Juegos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="vt323-regular text-light d-flex flex-column min-vh-100" style="background-image: url(img/bodyreal.jpg);">
+    <header>
+        <nav class="navbar navbar-expand-lg" style="background-color:rgb(132, 64, 172);" data-bs-theme="light">
+            <div class="container-fluid">
+                <a class="navbar-brand vt323-regular" href="index.html">
+                    <img width="180px" src="img/retrocode1.jpg" alt="">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                    <div class="navbar-nav ms-auto fs-4">
+                        <ul class="nav">
+                            <li class="nav-item p-2 rounded link-custom">
+                                <a class="nav-link text-light" href="index.html">Home</a>
+                            </li>
+                            <li class="nav-item p-2 rounded link-custom">
+                                <a class="nav-link text-light" href="quienes-somos.html">¿Quienes Somos?</a>
+                            </li>
+                            <li class="nav-item p-2 rounded link-custom">
+                                <a class="nav-link text-light" href="aventura.html">Aventura</a>
+                            </li>
+                            <li class="nav-item p-2 rounded link-custom">
+                                <a class="nav-link text-light" href="arcade.html">Arcade</a>
+                            </li>
+                            <li class="nav-item p-2 rounded link-custom">
+                                <a class="nav-link text-light" href="terror.html">Terror</a>
+                            </li>
+                            <li class="nav-item p-2 rounded link-custom">
+                                <a class="nav-link text-light" href="formulario.html">Formulario</a>
+                            </li>
+                            <li class="nav-item p-2 rounded link-custom">
+                                <a class="nav-link text-light" href="creditos.html">Creditos</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main class="container flex-grow-1">
+        <h1 class="text-center my-5">Todos los juegos</h1>
+        <div class="row" id="juegos-container"></div>
+    </main>
+    <footer class="mx-auto w-100" style="background-color:rgb(132, 64, 172);">
+        <p class="text-light text-center p-4">Todos los derechos reservados - 2025 CFP20</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/juegos.js"></script>
+    <script>mostrarTodos();</script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+
+body {
+  font-weight: bold;
+}
+.vt323-regular {
+  font-family: "VT323", monospace;
+  font-style: normal;
+  color: white;
+}
+
+.link-custom:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
